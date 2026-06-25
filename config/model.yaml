@@ -1,0 +1,20 @@
+# Path ke weight YOLO (Ultralytics). Ganti setelah training selesai.
+vehicle_model:
+  weights: "models/vehicle/best.pt"
+  imgsz: 960
+  conf_threshold: 0.35
+  iou_threshold: 0.45
+  # Kosong / dihapus = semua kelas dari model (bis, mobil, motor, pickup, truk, …)
+  target_classes: []
+
+plate_model:
+  weights: "best.pt"
+  imgsz: 1280
+  conf_threshold: 0.25
+  iou_threshold: 0.45
+
+ocr:
+  engine: "paddleocr"  # paddleocr | mock
+  min_confidence: 0.85
+  # Agregasi multi-frame: ambil N prediksi terbaik per track
+  aggregation_frames: 8

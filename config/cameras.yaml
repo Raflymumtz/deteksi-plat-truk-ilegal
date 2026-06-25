@@ -1,0 +1,14 @@
+# Daftar kamera CCTV (RTSP). Sesuaikan URL dengan NVR/DVR lapangan.
+cameras:
+  - id: cam_pssi_gate_a
+    name: "PSSI Gate A"
+    location: "Area PSSI - Gerbang A"
+    rtsp_url: "rtsp://user:pass@192.168.1.100:554/stream1"
+    enabled: true
+    # Garis crossing: dua titik [x1,y1], [x2,y2] dalam koordinat frame (pixel)
+    # Arah positif: vektor dari p1 ke p2; kendaraan dianggap crossing jika bbox center melewati garis
+    crossing_line:
+      p1: [100, 400]
+      p2: [900, 400]
+    # ROI opsional untuk membatasi deteksi kendaraan [x, y, w, h] atau null untuk full frame
+    vehicle_roi: null

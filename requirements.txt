@@ -1,0 +1,24 @@
+# Core
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+sqlmodel>=0.0.14
+httpx>=0.26.0
+python-multipart>=0.0.6
+pyyaml>=6.0.1
+
+# Inference (optional GPU: install torch from pytorch.org for your CUDA)
+opencv-python-headless>=4.9.0.80
+Pillow>=10.0.0
+numpy>=1.26.0
+ultralytics>=8.1.0
+torch>=2.1.0
+torchvision>=0.16.0
+
+# OCR (optional; heavy deps — install when ready)
+# paddlepaddle-gpu / paddlepaddle
+# paddleocr
+
+# WhatsApp (Twilio)
+twilio>=9.0.0

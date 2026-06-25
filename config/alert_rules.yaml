@@ -1,0 +1,15 @@
+# Rule engine operasional
+ocr_min_confidence_auto: 0.85
+# Cooldown antar alert untuk kombinasi yang sama (detik)
+dedupe_window_seconds: 120
+# Jam operasional whitelist (format 24h). Di luar ini → out_of_time jika pelat authorized.
+default_operating_hours:
+  start: "06:00"
+  end: "22:00"
+# Review queue: jika OCR < threshold tapi crossing terjadi
+review_queue_on_low_ocr: true
+# Rate limit notifikasi WhatsApp per menit (global)
+whatsapp_max_messages_per_minute: 30
+# Retry notifikasi
+notification_max_retries: 3
+notification_retry_backoff_seconds: 5
